@@ -138,7 +138,7 @@ Gemini 5h 1% · Gemini 7d 18% · Claude/GPT 5h 0% · Claude/GPT 7d 0%
 Sources are tried in this order.
 
 1. `last-usage.json` if less than **5 minutes** old.
-2. One live `POST https://cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary`, saved on success.
+2. One live `POST https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary`, saved on success.
 3. One Antigravity `/usage` run.
 4. `last-usage.json` if less than **60 minutes** old.
 
@@ -166,7 +166,7 @@ For the protocol and a recipe to rebuild the tool, see
 ## 🔒 Privacy & security
 
 - Reads the existing Antigravity login. Antigravity handles token refresh.
-- Sends the access token only to **`cloudcode-pa.googleapis.com`** in direct requests.
+- Sends the access token only to **`daily-cloudcode-pa.googleapis.com`** in direct requests.
 - Keeps only quota fields in the cache and JSON output. The plan lookup extracts the tier name for display.
 - Keeps tokens, request headers, and email addresses out of errors and verbose output.
 - **No telemetry or third-party calls from this CLI.**

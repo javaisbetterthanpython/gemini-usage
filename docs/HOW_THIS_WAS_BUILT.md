@@ -14,13 +14,17 @@ their shared usage windows. The second identifies the subscribed tier.
 ## 2. The request that returns both groups
 
 ```http
-POST https://cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary
+POST https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary
 Authorization: Bearer <access token>
 Content-Type: application/json
 User-Agent: antigravity/cli/1.5.17 (darwin/arm64)
 
 {}
 ```
+
+Use the `daily-cloudcode-pa` host, as `agy` does. The production
+`cloudcode-pa` host answers the same request with an older model list and
+untouched windows: after real Gemini use it still reported 100% remaining.
 
 The User-Agent is required for the `Gemini Models` group. A generic agent or a
 fabricated version such as `0.0.0` returned a partial summary. Read the version

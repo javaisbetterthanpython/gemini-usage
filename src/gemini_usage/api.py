@@ -17,8 +17,8 @@ from pathlib import Path
 from .auth import LOGIN_HELP, resolve_credentials
 from .report import parse_tsv, quota_text, shape
 
-URL = 'https://cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary'
-PLAN_URL = 'https://cloudcode-pa.googleapis.com/v1internal:loadCodeAssist'
+URL = 'https://daily-cloudcode-pa.googleapis.com/v1internal:retrieveUserQuotaSummary'
+PLAN_URL = 'https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist'
 DEFAULT_AGY_VERSION = '1.5.17'
 FRESH = 300
 MAX_AGE = 3600
